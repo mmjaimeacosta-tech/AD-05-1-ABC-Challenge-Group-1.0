@@ -1,7 +1,11 @@
 html {
     height: 100%;
     width: 100%;
-  }
+}
+
+body {
+    background-color: #808080;
+}
 
 img {
   width: 606px;
@@ -9,4 +13,6 @@ img {
 
 .Azul{
   color: blue;
+h3{
+  color:red
 }
