@@ -12,9 +12,13 @@ img {
 }
 
 #red{
-  color:rgb(214, 10, 10)
+  color:rgb(214, 10, 10);
 }
 
 .Azul{
-  color:blue
+  color:blue;
+}
+
+#green{
+  color:green;
 }
