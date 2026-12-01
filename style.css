@@ -1,12 +1,16 @@
 html {
     height: 100%;
     width: 100%;
-  }
+}
+
+body {
+    background-color: #808080;
+}
 
 img {
   width: 606px;
 }
 
-h3{
-  color:red
+#red{
+  color:rgb(214, 10, 10)
 }
