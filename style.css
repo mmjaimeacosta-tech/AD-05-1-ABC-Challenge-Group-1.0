@@ -1,8 +1,12 @@
 html {
     height: 100%;
     width: 100%;
-  }
+}
+
+body {
+    background-color: #808080;
+}
 
 img {
-  width: 606px;
+    width: 606px;
 }
